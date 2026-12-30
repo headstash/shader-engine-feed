@@ -1,6 +1,6 @@
 ---
 title: 98 new scenes, live streaming and surround sound
-needs: 2026.12.30.0003
+needs: 2026.12.30.0012
 ---
 Fluids you can paint with, particles by the hundred thousand, four things that melt, effects for your clips, whole landscapes, angels and skulls. And the studio itself streams, fills a room with sound, and plays a set by itself.
 
