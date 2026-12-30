@@ -1,6 +1,926 @@
 {
-	"commit": "75d889d1c67ce96d9f69a2a0ef802ba5bfba1d5d",
-	"released": "2026.12.26.0242",
-	"posts": [],
+	"commit": "5944f59a789abefc79299e69a67dc743fabc9ceb",
+	"released": "2026.12.30.0012",
+	"posts": [
+		{
+			"id": "2026-12-29-scenes-streaming-surround",
+			"title": "98 new scenes, live streaming and surround sound",
+			"date": "2026-12-29",
+			"needs": "2026.12.30.0012",
+			"blocks": [
+				{
+					"kind": "text",
+					"text": "Fluids you can paint with, particles by the hundred thousand, four things that melt, effects for your clips, whole landscapes, angels and skulls. And the studio itself streams, fills a room with sound, and plays a set by itself."
+				},
+				{
+					"kind": "text",
+					"text": "A few to begin with:"
+				},
+				{
+					"kind": "example",
+					"example": "fluids/paint.js",
+					"title": "Paint",
+					"text": "Pick a fluid and paint with it: smoke, fire, ink in water, aurora, cream in coffee and more.",
+					"picture": "pictures/fluids-paint.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/skull-to-dust.js",
+					"title": "Skull to Dust",
+					"text": "A skull made of a quarter of a million grains, until a wind gets up.",
+					"picture": "pictures/particles-skull-to-dust.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "melting/running-wax.js",
+					"title": "Running Wax",
+					"text": "Marbled wax that never sets, drawn out into long tongues.",
+					"picture": "pictures/melting-running-wax.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/tentacles.js",
+					"title": "Tentacles",
+					"text": "A knot of forty of them, wet and heavy, turning over in the dark.",
+					"picture": "pictures/creatures-tentacles.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "text/kanji-rain/main.js",
+					"title": "Kanji Rain",
+					"text": "Millions of letters of real sushi recipes, raining on a city you fly through.",
+					"picture": "pictures/text-kanji-rain.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Find your way in",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "Discover shows every scene there is over the whole window, by what it is, with pictures. What is new comes first. Run a scene as it is, or load it onto a deck."
+				},
+				{
+					"kind": "text",
+					"text": "three.js's own examples are in there too: get one, or all of them, and play them like any other scene."
+				},
+				{
+					"kind": "heading",
+					"text": "Go live",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "Stream from the Output menu to Twitch, YouTube, Facebook, Instagram, TikTok or a server of your own. Recordings have settings of their own: quality, HDR10, MP4, MKV or HAP, 30 or 60 frames a second, and an upright 9:16 file beside the wide one."
+				},
+				{
+					"kind": "text",
+					"text": "Sound and picture now start together, and stay together."
+				},
+				{
+					"kind": "heading",
+					"text": "Sound all round the room",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "Say where your speakers stand, and decks, scenes, synths and films with surround play from where they should. Drag a deck around the room by hand. A recording can keep a channel for each speaker."
+				},
+				{
+					"kind": "heading",
+					"text": "Decks and sets",
+					"count": 0
+				},
+				{
+					"kind": "point",
+					"text": "Auto DJ plays: it picks the next song by tempo and key, and fills the gaps ahead."
+				},
+				{
+					"kind": "point",
+					"text": "Smartlists and Playlists in the Library, and several songs picked at once."
+				},
+				{
+					"kind": "point",
+					"text": "VST3 plugins and built-in sound effects on any clip, deck or the output, each with its own window. A plugin's settings are in groups in Controls, and on Linux its own view can be there instead."
+				},
+				{
+					"kind": "point",
+					"text": "Plugin instruments on a deck, played from your MIDI keyboards, with the set stopped too."
+				},
+				{
+					"kind": "point",
+					"text": "Synths and scenes that make sound play on decks, with their notes and controls kept in the clip."
+				},
+				{
+					"kind": "point",
+					"text": "A video on the Timeline can be its picture, its sound, or both."
+				},
+				{
+					"kind": "point",
+					"text": "Live pictures on the clips that play, and the tempo on the status bar."
+				},
+				{
+					"kind": "point",
+					"text": "Presets imported from Resolume: File, Import Resolume presets."
+				},
+				{
+					"kind": "heading",
+					"text": "Controllers",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "Plug in an Akai APC40 mkII or a Novation Launchpad Pro and it launches your clips, lights and all. On Linux the Maschine Studio, the first Komplete Kontrol keyboards and the first Traktor Kontrol S2 work too, screens and displays included."
+				},
+				{
+					"kind": "text",
+					"text": "Have another one? Ask the Assistant to map it. It finds what is plugged in, asks what each pad, knob and fader should do, and writes the file for you."
+				},
+				{
+					"kind": "heading",
+					"text": "Pictures and light",
+					"count": 0
+				},
+				{
+					"kind": "point",
+					"text": "Every setting for rendering a scene to a picture or a film, with Draft, Standard and Final to start from."
+				},
+				{
+					"kind": "point",
+					"text": "Render Scale beside Upscale, for each clip and effect."
+				},
+				{
+					"kind": "point",
+					"text": "Reflections stay right while things move, and people and creatures cast light and shadow in the pose they are in."
+				},
+				{
+					"kind": "point",
+					"text": "A test card, the logo or an image as the input."
+				},
+				{
+					"kind": "point",
+					"text": "Wide and all-round views stay sharp to the edges."
+				},
+				{
+					"kind": "heading",
+					"text": "For your own scenes",
+					"count": 0
+				},
+				{
+					"kind": "point",
+					"text": "Sparks, embers, dust and ribbons; wind in trees and grass; low fog, creeks, and ground that keeps tracks."
+				},
+				{
+					"kind": "point",
+					"text": "Scenes can hear more: pitch, brightness, noise and calls, from the sound you choose."
+				},
+				{
+					"kind": "point",
+					"text": "A scene's materials as a graph of nodes, beside its code."
+				},
+				{
+					"kind": "point",
+					"text": "The synth has a mode for playing one line, with three kinds of trigger and glide."
+				},
+				{
+					"kind": "heading",
+					"text": "The Assistant",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "It finds songs, reads your set, checks a mix and renders. It sees how a scene moves, not only one picture of it. Chats sit side by side as tabs and columns, are there again the next time, and go on where they were cut off."
+				},
+				{
+					"kind": "heading",
+					"text": "Resolume",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "On Windows and Mac the Shader Engine plugins for Resolume come with the studio, which puts them in place for you. Sign in once and they are licensed too."
+				},
+				{
+					"kind": "heading",
+					"text": "When something goes wrong",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "A scene that stops says so on its clip, and one that crashed the studio waits for you at the next start instead of playing again. Files that can't be opened or saved are named, with what to do. Help has Report a Problem."
+				},
+				{
+					"kind": "heading",
+					"text": "Good to know",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "Recordings now go into Videos, Shader Engine Studio, unless you chose a folder."
+				},
+				{
+					"kind": "heading",
+					"text": "Fluids",
+					"count": 4
+				},
+				{
+					"kind": "example",
+					"example": "fluids/fireballs.js",
+					"title": "Fireballs",
+					"text": "Explosions over a wet field at night, none like the last.",
+					"picture": "pictures/fluids-fireballs.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "fluids/planets.js",
+					"title": "Planets",
+					"text": "Worlds whose weather is a real fluid: gas giants with bands, storms and rings, and a star.",
+					"picture": "pictures/fluids-planets.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "fluids/relief.js",
+					"title": "Relief",
+					"text": "A fluid as a surface with height, in lacquer, metal and more.",
+					"picture": "pictures/fluids-relief.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "fluids/streamers.js",
+					"title": "Streamers",
+					"text": "Up to a million fine things carried through space by a fluid.",
+					"picture": "pictures/fluids-streamers.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Particles",
+					"count": 12
+				},
+				{
+					"kind": "example",
+					"example": "particles/fireworks.js",
+					"title": "Fireworks",
+					"text": "Shells over a lake at night: peonies, willows, palms, crackle and mines.",
+					"picture": "pictures/particles-fireworks.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/loose-beads.js",
+					"title": "Loose Beads",
+					"text": "A hundred thousand glass beads that hold a shape, then are let go into the wind.",
+					"picture": "pictures/particles-loose-beads.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/molten-swarm.js",
+					"title": "Molten Swarm",
+					"text": "Tens of thousands of beads crawl over something black that melts.",
+					"picture": "pictures/particles-molten-swarm.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/springy-ropes.js",
+					"title": "Springy Ropes",
+					"text": "A thousand strings of beads that stream, stretch and snap back.",
+					"picture": "pictures/particles-springy-ropes.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/field-dust.js",
+					"title": "Field Dust",
+					"text": "A quarter of a million specks that show the field they move in.",
+					"picture": "pictures/particles-field-dust.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/rising-stones.js",
+					"title": "Rising Stones",
+					"text": "Stones shiver, lift off dry ground at dusk, and come down with all their weight.",
+					"picture": "pictures/particles-rising-stones.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/stadium-flashes.js",
+					"title": "Stadium Flashes",
+					"text": "A dark stand full of people, and the flashes of their cameras.",
+					"picture": "pictures/particles-stadium-flashes.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/body-curtain.js",
+					"title": "Body Curtain",
+					"text": "Somebody walks through a curtain of light, and the hole closes behind them.",
+					"picture": "pictures/particles-body-curtain.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/body-dust.js",
+					"title": "Body Dust",
+					"text": "A person stirs the dust in a beam of light, or is made of it.",
+					"picture": "pictures/particles-body-dust.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/body-lightning.js",
+					"title": "Body Lightning",
+					"text": "Arcs jump between a person's hands, feet and head.",
+					"picture": "pictures/particles-body-lightning.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/body-shatter.js",
+					"title": "Body Shatter",
+					"text": "A person of broken stone and metal bursts apart and comes together again.",
+					"picture": "pictures/particles-body-shatter.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "particles/body-streaks.js",
+					"title": "Body Streaks",
+					"text": "Streaks of light shot from a person's hands.",
+					"picture": "pictures/particles-body-streaks.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Melting",
+					"count": 5
+				},
+				{
+					"kind": "example",
+					"example": "melting/spun-cream.js",
+					"title": "Spun Cream",
+					"text": "Three dyes poured together that stir each other.",
+					"picture": "pictures/melting-spun-cream.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "melting/onion-skins.js",
+					"title": "Onion Skins",
+					"text": "Bulbs that never stop growing new skins from the heart.",
+					"picture": "pictures/melting-onion-skins.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "melting/raw-muscle.js",
+					"title": "Raw Muscle",
+					"text": "Bundles of wet fibre that slide past, twist and flex.",
+					"picture": "pictures/melting-raw-muscle.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "volumes/melt.js",
+					"title": "Melt",
+					"text": "A skull and a knot that melt into each other.",
+					"picture": "pictures/volumes-melt.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "volumes/meltdown.js",
+					"title": "Meltdown",
+					"text": "A black metal skull runs down its own face, then climbs back up.",
+					"picture": "pictures/volumes-meltdown.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Effects for your clips",
+					"count": 10
+				},
+				{
+					"kind": "example",
+					"example": "effects/wax-melt.js",
+					"title": "Wax Melt",
+					"text": "The clip runs down like hot wax.",
+					"picture": "pictures/effects-wax-melt.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/cream-melt.js",
+					"title": "Cream Melt",
+					"text": "The clip's red, green and blue stir each other into marbling.",
+					"picture": "pictures/effects-cream-melt.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/muscle-melt.js",
+					"title": "Muscle Melt",
+					"text": "The clip is drawn on fibres that sway, and flex on the kick.",
+					"picture": "pictures/effects-muscle-melt.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/onion-melt.js",
+					"title": "Onion Melt",
+					"text": "The clip grows ring after ring out of its bright shapes.",
+					"picture": "pictures/effects-onion-melt.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/blown-dust.js",
+					"title": "Blown Dust",
+					"text": "The picture comes apart into fine dust, rides a wind and comes home.",
+					"picture": "pictures/effects-blown-dust.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/fireworks-burst.js",
+					"title": "Fireworks Burst",
+					"text": "Shells burst where the picture is bright or moves, in its own colours.",
+					"picture": "pictures/effects-fireworks-burst.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/floating-slabs.js",
+					"title": "Floating Slabs",
+					"text": "The picture cracks into slabs of stone that lift off and crash back.",
+					"picture": "pictures/effects-floating-slabs.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/motion-dots.js",
+					"title": "Motion Dots",
+					"text": "Whatever moves sheds a spray of small round dots.",
+					"picture": "pictures/effects-motion-dots.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/smoulder.js",
+					"title": "Smoulder",
+					"text": "What is bright or moves gives off real smoke.",
+					"picture": "pictures/effects-smoulder.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "effects/sparkle.js",
+					"title": "Sparkle",
+					"text": "The highlights catch the light and twinkle.",
+					"picture": "pictures/effects-sparkle.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Creatures and angels",
+					"count": 10
+				},
+				{
+					"kind": "example",
+					"example": "creatures/angels/seraphim.js",
+					"title": "Seraphim",
+					"text": "The burning ones, with six wings.",
+					"picture": "pictures/creatures-angels-seraphim.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/angels/cherubim.js",
+					"title": "Cherubim",
+					"text": "Four faces and four wings: man, lion, ox and eagle.",
+					"picture": "pictures/creatures-angels-cherubim.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/angels/thrones.js",
+					"title": "Thrones",
+					"text": "Wheels within wheels, their rims crowded with eyes.",
+					"picture": "pictures/creatures-angels-thrones.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/angels/dominions.js",
+					"title": "Dominions",
+					"text": "A robe as tall as a tower.",
+					"picture": "pictures/creatures-angels-dominions.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/deep-space/main.js",
+					"title": "Deep Space Bloom",
+					"text": "Creatures drift through a derelict hall of wet black chrome and bone.",
+					"picture": "pictures/creatures-deep-space.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/flower-skull/main.js",
+					"title": "Flower Skull",
+					"text": "A skull grown through with neon peonies; the bass opens its jaw.",
+					"picture": "pictures/creatures-flower-skull.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "characters/adrift.js",
+					"title": "Adrift",
+					"text": "Bodies float in black haze among bare bulbs, and space folds round on itself.",
+					"picture": "pictures/characters-adrift.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/horse/main.js",
+					"title": "Horse",
+					"text": "Close enough to touch, in six coats and every gait, each hoof beat heard.",
+					"picture": "pictures/creatures-horse.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/pearl/main.js",
+					"title": "Pearl",
+					"text": "A baby octopus afloat in the dark, who looks back at you.",
+					"picture": "pictures/creatures-pearl.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "creatures/songbird/main.js",
+					"title": "Songbird",
+					"text": "A creature grown by the music, floating over a park at golden hour.",
+					"picture": "pictures/creatures-songbird.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Skulls and geometry",
+					"count": 13
+				},
+				{
+					"kind": "example",
+					"example": "geometry/mirror-skull.js",
+					"title": "Mirror Skull",
+					"text": "Laid with broken mirror that lifts off as the bass passes.",
+					"picture": "pictures/geometry-mirror-skull.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/opened-skull.js",
+					"title": "Opened Skull",
+					"text": "A horned bronze skull cut open, nothing inside but lines of light.",
+					"picture": "pictures/geometry-opened-skull.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/patchwork-skull.js",
+					"title": "Patchwork Skull",
+					"text": "Every shard of it made by another craftsman.",
+					"picture": "pictures/geometry-patchwork-skull.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/veined-skull.js",
+					"title": "Veined Skull",
+					"text": "Glowing veins crawl up it, and every kick runs along them.",
+					"picture": "pictures/geometry-veined-skull.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/spine.js",
+					"title": "Spine",
+					"text": "A skull on a spine as long as a snake, reared up from its coils.",
+					"picture": "pictures/geometry-spine.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "raytk/folded-ribbons.js",
+					"title": "Folded Ribbons",
+					"text": "A nest of metal ribbons and glowing beads, folded through four dimensions.",
+					"picture": "pictures/raytk-folded-ribbons.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "raytk/folded-ribbons-solid.js",
+					"title": "Folded Ribbons Solid",
+					"text": "The same nest as real things in space.",
+					"picture": "pictures/raytk-folded-ribbons-solid.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "raytk/folded-ribbons-foundry.js",
+					"title": "Folded Ribbons Foundry",
+					"text": "The nest over black water, melting and pouring off as liquid metal.",
+					"picture": "pictures/raytk-folded-ribbons-foundry.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/shaggy-beast.js",
+					"title": "Shaggy Beast",
+					"text": "A horned skull in a heavy pelt the bass runs through.",
+					"picture": "pictures/geometry-shaggy-beast.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/furred-lure.js",
+					"title": "Furred Lure",
+					"text": "Furred from end to end, it hangs in the dark and coils.",
+					"picture": "pictures/geometry-furred-lure.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/nerve-heart.js",
+					"title": "Nerve Heart",
+					"text": "A dark heart overgrown with nerves; each kick runs along every branch.",
+					"picture": "pictures/geometry-nerve-heart.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/the-seal.js",
+					"title": "The Seal",
+					"text": "Black stone with a sign cut deep in it, and what it holds back reaching round.",
+					"picture": "pictures/geometry-the-seal.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "geometry/puzzle-box.js",
+					"title": "Puzzle Box",
+					"text": "Dark metal and brass whose layers turn on the beat until it opens.",
+					"picture": "pictures/geometry-puzzle-box.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Landscapes",
+					"count": 10
+				},
+				{
+					"kind": "example",
+					"example": "nature/meadow/main.js",
+					"title": "Meadow",
+					"text": "A park at golden hour, the low sun behind the trees.",
+					"picture": "pictures/nature-meadow.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/tall-grass/main.js",
+					"title": "Tall Grass",
+					"text": "A hollow between hills, every blade its own, all the way to the horizon.",
+					"picture": "pictures/nature-tall-grass.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/crystal-meadow/main.js",
+					"title": "Crystal Meadow",
+					"text": "Enormous crystal spires break out of the same land.",
+					"picture": "pictures/nature-crystal-meadow.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/melting-meadow/main.js",
+					"title": "Melting Meadow",
+					"text": "Three ways to melt a shape, side by side in the meadow.",
+					"picture": "pictures/nature-melting-meadow.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/fireflies/main.js",
+					"title": "Fireflies",
+					"text": "Swarms of them over the grass at blue hour.",
+					"picture": "pictures/nature-fireflies.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/night-garden/main.js",
+					"title": "Night Garden",
+					"text": "A mossy log at night, every petal on its edge burning white.",
+					"picture": "pictures/nature-night-garden.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/alien-flowers/main.js",
+					"title": "Alien Flowers",
+					"text": "Flowers that grow as real ones do, on another planet.",
+					"picture": "pictures/nature-alien-flowers.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/kelp-forest/main.js",
+					"title": "Kelp Forest",
+					"text": "Giant kelp under twelve metres of clear sea.",
+					"picture": "pictures/nature-kelp-forest.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/live-oaks/main.js",
+					"title": "Live Oaks",
+					"text": "The great southern oaks of the Mississippi coast.",
+					"picture": "pictures/nature-live-oaks.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "nature/oaks-in-the-wind.js",
+					"title": "Oaks in the Wind",
+					"text": "Hundreds of them in a gale, every leaf moving.",
+					"picture": "pictures/nature-oaks-in-the-wind.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Impact, glass and stone",
+					"count": 4
+				},
+				{
+					"kind": "example",
+					"example": "destruction/name-in-a-blast.js",
+					"title": "Name in a Blast",
+					"text": "Your logo in forged iron, blown up on the drop.",
+					"picture": "pictures/destruction-name-in-a-blast.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "soft/name-in-the-pit.js",
+					"title": "Name in the Pit",
+					"text": "Your logo red hot, sunk in a pit of eyeballs and skulls.",
+					"picture": "pictures/soft-name-in-the-pit.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "soft/eye-pit.js",
+					"title": "Eye Pit",
+					"text": "A heap of soft eyeballs and skulls the kick throws up.",
+					"picture": "pictures/soft-eye-pit.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "realism/neon-statue.js",
+					"title": "Neon Statue",
+					"text": "A marble bust in a dark hall of neon tubes.",
+					"picture": "pictures/realism-neon-statue.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Superflow, structures and sound",
+					"count": 4
+				},
+				{
+					"kind": "example",
+					"example": "superflow/in-the-mist.js",
+					"title": "In the Mist",
+					"text": "A golden piece in a cloud that turns about it.",
+					"picture": "pictures/superflow-in-the-mist.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "superflow/clouds/main.js",
+					"title": "Superflow Clouds",
+					"text": "A sculpture inside a swirling cloud that it lights itself.",
+					"picture": "pictures/superflow-clouds.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "structures/eisenscript.js",
+					"title": "EisenScript",
+					"text": "Pick a script and a structure grows from it.",
+					"picture": "pictures/structures-eisenscript.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "sound/around-the-room/main.js",
+					"title": "Around the Room",
+					"text": "Every sound flies where it is heard among your speakers, seen from above.",
+					"picture": "pictures/sound-around-the-room.jpg"
+				},
+				{
+					"kind": "heading",
+					"text": "Our plugins, as scenes",
+					"count": 21
+				},
+				{
+					"kind": "example",
+					"example": "plugins/superflow/main.js",
+					"title": "Superflow",
+					"text": "Particles that draw the superformula's shapes.",
+					"picture": "pictures/plugins-superflow.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/accelerator/main.js",
+					"title": "Superflow Accelerator",
+					"text": "Particles chase targets along a spinning curve.",
+					"picture": "pictures/plugins-accelerator.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/super-fluid/main.js",
+					"title": "Super Fluid",
+					"text": "The superformula as a 3D fluid.",
+					"picture": "pictures/plugins-super-fluid.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/swarm/main.js",
+					"title": "Swarm",
+					"text": "Trails that swirl through a field of noise.",
+					"picture": "pictures/plugins-swarm.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/skinner/main.js",
+					"title": "Skinner",
+					"text": "Glitches and trails from how a figure moved.",
+					"picture": "pictures/plugins-skinner.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/kvant-grass/main.js",
+					"title": "Kvant Grass",
+					"text": "Grassland swaying in the wind.",
+					"picture": "pictures/plugins-kvant-grass.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/kvant-spray/main.js",
+					"title": "Kvant Spray",
+					"text": "A spray of small shapes, with glowing lures.",
+					"picture": "pictures/plugins-kvant-spray.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/kvant-stream/main.js",
+					"title": "Kvant Stream",
+					"text": "Streamlines of particles.",
+					"picture": "pictures/plugins-kvant-stream.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/kvant-tunnel/main.js",
+					"title": "Kvant Tunnel",
+					"text": "A tunnel bent by fractals.",
+					"picture": "pictures/plugins-kvant-tunnel.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/kvant-wall/main.js",
+					"title": "Kvant Wall",
+					"text": "A wall of shapes moved by noise.",
+					"picture": "pictures/plugins-kvant-wall.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/kvant-wig/main.js",
+					"title": "Kvant Wig",
+					"text": "Hair that follows how it is moved.",
+					"picture": "pictures/plugins-kvant-wig.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/shape-march.fs",
+					"title": "Shape March",
+					"text": "An endless grid of boxes with your picture on them.",
+					"picture": "pictures/plugins-shape-march.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/shady-fluid.fs",
+					"title": "Shady Fluid",
+					"text": "Warps the picture in rolling folds.",
+					"picture": "pictures/plugins-shady-fluid.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/oil-spill.fs",
+					"title": "Oil Spill",
+					"text": "An iridescent film of oil.",
+					"picture": "pictures/plugins-oil-spill.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/deform-waves.fs",
+					"title": "Deform Waves",
+					"text": "Bends the picture with waves.",
+					"picture": "pictures/plugins-deform-waves.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/sinusoidal-warp.fs",
+					"title": "Sinusoidal Warp",
+					"text": "Refracts it through folded sines.",
+					"picture": "pictures/plugins-sinusoidal-warp.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/mini-dispersion.fs",
+					"title": "Mini Dispersion",
+					"text": "Smears it into its colours.",
+					"picture": "pictures/plugins-mini-dispersion.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/waterly.fs",
+					"title": "Waterly",
+					"text": "Shows it through moving water.",
+					"picture": "pictures/plugins-waterly.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/ssao.fs",
+					"title": "SSAO",
+					"text": "Shades it as if its red were depth.",
+					"picture": "pictures/plugins-ssao.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/equirectangular.fs",
+					"title": "Equirectangular",
+					"text": "Wraps it on a sphere to look round in.",
+					"picture": "pictures/plugins-equirectangular.jpg"
+				},
+				{
+					"kind": "example",
+					"example": "plugins/panoramic.fs",
+					"title": "Panoramic",
+					"text": "Looks into a panorama through a fisheye.",
+					"picture": "pictures/plugins-panoramic.jpg"
+				}
+			]
+		}
+	],
 	"scenes": {}
 }
