@@ -17,6 +17,9 @@ if (process.argv.includes('--release')) {
 	writeFileSync(join(root, 'released'), `${version}\n`);
 	for (const f of readdirSync(join(root, 'posts')).filter(f => f.endsWith('.md'))) swap(join(root, 'posts', f), /^(needs: |- \[[^\]]+\]\([^)]+\) \(needs )next\b/gm, `$1${version}`);
 	for (const e of existsSync(join(root, 'scenes')) ? readdirSync(join(root, 'scenes')) : []) { const f = join(root, 'scenes', e, 'scene.json'); if (existsSync(f)) swap(f, /("needs"\s*:\s*")next"/, `$1${version}"`); }
+	// (the newer built-in scenes given out until now come with it: a studio of that version is offered them no more)
+	const list = join(root, 'examples.json');
+	if (existsSync(list)) writeFileSync(list, JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(readFileSync(list, 'utf8'))).map(([n, e]) => [n, { ...e, until: e.until || version }])), null, '\t') + '\n');
 	process.exit(0);
 }
 const check = process.argv.includes('--check'), commit = process.argv[process.argv.indexOf('--commit') + 1];
@@ -53,6 +56,22 @@ for (const entry of list('scenes').filter(e => e.isDirectory())) {
 		version: hash.digest('hex').slice(0, 16), main, bytes: sized.reduce((n, [, b]) => n + b, 0), files: sized };
 }
 
+// newer built-in scenes (examples.json, written by the studio repository's scripts/feed-example.mjs), their files in examples/
+const examples = {};
+for (const [name, e] of Object.entries(existsSync(join(root, 'examples.json')) ? JSON.parse(readFileSync(join(root, 'examples.json'), 'utf8')) : {})) {
+	const where = `examples.json: ${name}`;
+	if (!e.files?.includes(name)) { wrong.push(`${where}: its files don't have the scene itself`); continue; }
+	if (!e.needs) wrong.push(`${where}: which version is it for? ("needs")`);
+	version(e.until, where);
+	const gone = e.files.filter(f => !existsSync(join(root, 'examples', f)));
+	if (gone.length) { wrong.push(`${where}: no examples/${gone[0]}`); continue; }
+	if (waits(version(e.needs, where))) { held.push(`${where}: needs ${e.needs}`); continue; }
+	const hash = createHash('sha256');
+	for (const f of e.files) hash.update(f).update('\0').update(readFileSync(join(root, 'examples', f)));
+	const sized = e.files.map(f => [f, statSync(join(root, 'examples', f)).size]);
+	examples[name] = { needs: e.needs, until: e.until || undefined, version: hash.digest('hex').slice(0, 16), main: name, bytes: sized.reduce((n, [, b]) => n + b, 0), files: sized };
+}
+
 const posts = [];
 for (const entry of list('posts').filter(e => e.name.endsWith('.md'))) {
 	const id = entry.name.slice(0, -3), where = `posts/${entry.name}`, text = readFileSync(join(root, 'posts', entry.name), 'utf8').replace(/\r\n/g, '\n');
@@ -84,5 +103,5 @@ posts.sort((a, b) => a.id < b.id ? 1 : -1);
 for (const h of held) console.log(`held back  ${h}`);
 for (const w of wrong) console.error(`wrong      ${w}`);
 if (wrong.length) process.exit(1);
-console.log(`${posts.length} posts, ${Object.keys(scenes).length} scenes; the public version is ${released}`);
-if (!check) writeFileSync(join(root, 'feed.json'), JSON.stringify({ commit, released, posts, scenes }, null, '\t') + '\n');
+console.log(`${posts.length} posts, ${Object.keys(scenes).length} scenes, ${Object.keys(examples).length} newer built-in ones; the public version is ${released}`);
+if (!check) writeFileSync(join(root, 'feed.json'), JSON.stringify({ commit, released, posts, scenes, examples }, null, '\t') + '\n');

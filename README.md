@@ -50,6 +50,16 @@ A folder in `scenes/`: `main.js` (or `main.fs`, `index.html`, or what `package.j
 
 Everything here is public for good, its code too. A scene somebody changed is never written over: the newer one is put beside it.
 
+## A newer built-in scene
+
+A scene that comes with the studio can be brought up to date from here, without a release. In the studio's repository, with the change committed:
+
+```
+node scripts/feed-example.mjs creatures/pearl/main.js
+```
+
+It puts what changed since the public version into `examples/` and `examples.json` here, and says which other scenes share those files. Push it, and a studio of that version offers **Get the newer one** on the scene's page in Discover. It takes the built-in one's place; a copy somebody changed is their own and stays. `--release` ends the offer for the new version, which has the scene already. On a Mac and an iPad it comes with the next version only.
+
 ## The index
 
 GitHub writes `feed.json` after each push. `node build.mjs --check` says what is wrong, or held back, before one.
