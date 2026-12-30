@@ -1,0 +1,67 @@
+name: Report a problem
+description: Something crashes, looks wrong, runs slowly or doesn't work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything here is public. Please leave out license keys, passwords and e-mail addresses.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Where does it happen?
+      options:
+        - Shader Engine Studio
+        - Shader Engine plugin in Resolume
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In the Studio it is at the bottom of the Help menu. For the plugin, add your Resolume version. If you can't find it, say when you downloaded it.
+      placeholder: "2026.12.26.0242"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - iPad
+        - Android
+        - Quest
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: System version and graphics card
+      description: On an iPad, phone or headset, the model.
+      placeholder: Windows 11, NVIDIA RTX 3060
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, step by step, what you expected, and what you got instead.
+      placeholder: |
+        1. Opened …
+        2. Clicked …
+        I expected …
+        Instead …
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: Scene or shader
+      description: If it happens with a certain one, its name, a link (ISF, Shadertoy) or its code.
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots, video or log
+      description: |
+        Drag files in here. The Studio's logs are in the `.headstash/logs` folder in your home folder (Windows, macOS, Linux). A log can name your files and folders, so look through it before you post it.

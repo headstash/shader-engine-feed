@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: License, purchase or a question
+    url: https://www.headsta.sh/support/
+    about: Write to us privately. Issues here are public, so keep license keys and order details out of them.
+  - name: Roadmap
+    url: https://github.com/headstash/shader-engine-feed/blob/main/ROADMAP.md
+    about: What we are working on, and what comes next.

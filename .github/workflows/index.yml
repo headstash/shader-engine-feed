@@ -3,7 +3,7 @@ name: feed.json
 on:
   push:
     branches: [main]
-    paths-ignore: [feed.json, README.md]
+    paths-ignore: [feed.json, README.md, .github/ISSUE_TEMPLATE/**]
   workflow_dispatch:
 permissions:
   contents: write
