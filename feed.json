@@ -1,7 +1,73 @@
 {
-	"commit": "5944f59a789abefc79299e69a67dc743fabc9ceb",
-	"released": "2026.12.30.0012",
+	"commit": "6fd812beee1113df163c4cb2bda5e6e6c3b730e8",
+	"released": "2027.01.01.2221",
 	"posts": [
+		{
+			"id": "2027-01-01-any-agent-any-model",
+			"title": "Any agent, any model, several at once",
+			"date": "2027-01-01",
+			"needs": "2027.01.01.2221",
+			"blocks": [
+				{
+					"kind": "text",
+					"text": "Work with the agent you already use, on the model you choose, and have more than one going."
+				},
+				{
+					"kind": "heading",
+					"text": "Several chats at once",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "Send a message, start a New chat, and drag its tab to a side. Each chat can be with a different agent, and most can write to each other (Pi can receive messages but not send them): ask one to build a scene while another checks it."
+				},
+				{
+					"kind": "heading",
+					"text": "Your agent",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "The Assistant is our own, cleverly named. Beside it: Claude Code, GitHub Copilot, Antigravity, Codex, Cursor, OpenCode, Qwen Code, goose, Grok Build, Kiro and Pi, each on your own install and sign-in. On Linux and Mac, **More agents** adds others from the ACP Registry."
+				},
+				{
+					"kind": "heading",
+					"text": "Your model",
+					"count": 0
+				},
+				{
+					"kind": "text",
+					"text": "The Assistant works with open models on your own computer through Ollama, and with providers such as OpenRouter, Together, Groq, Fireworks, Cerebras, DeepInfra, Mistral, Google and xAI, besides Anthropic and OpenAI. Any other provider works from its address."
+				},
+				{
+					"kind": "heading",
+					"text": "Also new",
+					"count": 3
+				},
+				{
+					"kind": "example",
+					"example": "sound/cymatics-plate.js",
+					"title": "Cymatics Plate",
+					"text": "Sand on a metal plate finds a figure for every note."
+				},
+				{
+					"kind": "example",
+					"example": "sound/sound-shapes.js",
+					"title": "Sound Shapes",
+					"text": "Put it on a deck and play the pads: each sound draws its own path through space."
+				},
+				{
+					"kind": "example",
+					"example": "sound/call-creatures.js",
+					"title": "Call Creatures",
+					"text": "Every hit grows a creature out of its own sound. Bird calls are a good start."
+				},
+				{
+					"kind": "point",
+					"text": "Flower Skull and Night Garden have new looks."
+				}
+			]
+		},
 		{
 			"id": "2026-12-29-scenes-streaming-surround",
 			"title": "98 new scenes, live streaming and surround sound",
@@ -922,5 +988,6 @@
 			]
 		}
 	],
-	"scenes": {}
+	"scenes": {},
+	"examples": {}
 }
